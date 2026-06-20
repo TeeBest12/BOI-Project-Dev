@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Carding Sign Up</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Main Section -->
+  <section class="max-w-7xl mx-auto py-16 px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    
+    <!-- Left side: Promo text + logos -->
+    <div class="space-y-6">
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <div class="text-2xl font-bold text-blue-600">CD</div>
+        <span class="text-2xl font-semibold text-gray-800">Carding</span>
+      </div>
+
+      <!-- Promo text -->
+      <h2 class="text-3xl font-bold text-gray-800">Top Prices, Instant Payouts</h2>
+      <p class="text-lg text-gray-600">
+        A secure and trusted gift card platform—turn your cards into cash easily, quickly, and safely.
+      </p>
+
+      <!-- Logos row -->
+      <div class="h-12 w-full flex space-x-4 mt-6">
+        <img src="https://carding.icu/_nuxt/auth_group.vnMSx7tz.png" alt="Apple" class="h-12 mx-auto">
+      </div>
+    </div>
+
+    <!-- Right side: Sign up form -->
+    <div class="bg-white rounded-lg shadow-lg p-8">
+      <div class="flex justify-between items-center mb-6">
+        <h2 class="text-2xl font-bold text-gray-800">Sign up</h2>
+        <a href="#" class="text-blue-600 hover:underline">APP Download</a>
+      </div>
+
+      <form class="space-y-4">
+        <!-- Country -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Country</label>
+          <div class="flex items-center border rounded px-3 py-2">
+            <img src="https://v2-app-backend-public.afr-nigeria.ufileos.com/icon/Sell_Country_Nigeria%403x.webp" alt="Nigeria" class="h-5 w-5 mr-2">
+            <span class="text-gray-700">Nigeria (NG)</span>
+          </div>
+        </div>
+
+        <!-- Account -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Account</label>
+          <input type="text" placeholder="Email / Phone number" class="w-full border rounded px-3 py-2">
+        </div>
+
+        <!-- Verification code -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Verification Code</label>
+          <div class="flex">
+            <input type="text" placeholder="Enter code" class="flex-grow border rounded-l px-3 py-2">
+            <button type="button" class="bg-blue-600 text-white px-4 py-2 rounded-r">Send</button>
+          </div>
+        </div>
+
+        <!-- Password -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Password</label>
+          <input type="password" placeholder="Input password" class="w-full border rounded px-3 py-2">
+        </div>
+
+        <!-- Confirm Password -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Confirm Password</label>
+          <input type="password" placeholder="Confirm password" class="w-full border rounded px-3 py-2">
+        </div>
+
+        <!-- Referral code -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Referral Code (Optional)</label>
+          <input type="text" placeholder="Enter invitation code" class="w-full border rounded px-3 py-2">
+        </div>
+
+        <!-- Sign up button -->
+        <button type="submit" class="w-full bg-black text-white py-3 rounded-lg hover:bg-gray-800">
+          Sign up
+        </button>
+      </form>
+
+      <!-- Terms -->
+      <p class="mt-4 text-xs text-gray-500">
+        By continuing, you agree to Carding Term of Use and confirm that you have read Privacy Policy.
+      </p>
+
+      <!-- Sign in link -->
+      <p class="mt-4 text-sm text-gray-600">
+        Already have an account? <a href="#" class="text-blue-600 hover:underline">Sign in</a>
+      </p>
+    </div>
+  </section>
+
+</body>
+</html>

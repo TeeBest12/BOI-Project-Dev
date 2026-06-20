@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gift Card Exchange</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-blue-600 to-purple-700 min-h-screen text-white">
+  <a
+
+  <!-- Navbar -->
+  <header class="flex justify-between items-center px-8 py-4">
+    <nav class="flex space-x-6">
+      <a href="landingpage.html" class="hover:text-gray-200">Home</a>
+      <a href="sellgiftcard.html" class="hover:text-gray-200">Sell Gift Card</a>
+      <a href="faq.html" class="hover:text-gray-200">FAQ</a>
+      <a href="downloadapp.html" class="hover:text-gray-200">Download App</a>
+    </nav>
+    <div class="space-x-4">
+      <button class="bg-white text-blue-600 px-4 py-2 rounded">Sign up</button>
+      <button class="bg-gray-800 px-4 py-2 rounded">Log in</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-8 px-12 py-16">
+    <!-- Left side -->
+    <div class="flex flex-col justify-center space-y-6">
+      <h1 class="text-4xl font-bold">Got Gift Cards? Turn Them Into Cash Now!</h1>
+      <p class="text-lg">No stress, no waiting. Just sell your cards and get your money fast, straight into your wallet.</p>
+      <button class="bg-black text-white px-6 py-3 rounded-lg w-fit">Download App</button>
+      <div class="flex space-x-6 mt-4">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAMAAAC5zwKfAAACN1BMVEUAAAD///////////////////////////////////////////////////////////////////////3//v///f/8///fOz78tyX///r8//zxfxl6rzP9gC7/uSmCRJqTP5j/tyObPJXhSS1fvEPfNzyVPpWdOY33gx7fOjv2gx3hwTX7uCjFPF7hOjr1gSD6oSc+esIAn+FZvUf3gSBcuz4AnN8Aod9cu0kAn9xcrkJasD35oib6//9iukVAecX7//gAndrDPGEAltbA5bSbO5BhukADkdECkcuVPZdcskZbuD9ZtjzjOjz2///w/exNs9eaO5mj1pST0IOGxXJuuldksUzjOEHiwDPw///o/P7+9vzl9t80p9INls7W680Bi8us3KCZPImHL4d5wGZgt0LmODn2tirbRibheiH5gRrZ8/j35va/6/X4//Lz/fJ/zecBoONkwdzc9tPJ58B9QpOa0IePxIDHO2J1umFau0dRsDbXLjTPMC/R8Pn//vAApOT0/OH9893/+NQhnNT26Mvz48K8icD87b773L7C6rfnoquaWJaLRYyUyYPefoH2yGTRX1a7L1PyjEzlvjnaujZ1ry/8fCrufB/8tB625fTc3vSu4fD97O+a1+v54eK9yOHWq9nsztfNpMv2x7/5rrFHba83Zq79362y3Kfzz6b63Y732Y3fkI2ZL4but3urw3iNPHf3znXga23Yz2inO1/2ukv0uEfxo0LMQ0LgLjDkSC5woyXZeCNwC+JsAAAAEXRSTlMA3yAQ74BgUM+/n69wQJCPoFuwUkgAAAYxSURBVFjDvZkHe9MwEIbrJqFJaAsnyanNaksolE0gzSIhLW3pppu9995777333nvv/eM4xdCCLccJ8PDGQ3aefD6dTj5JybDAlpXtdkkSIHany+3IsWWYYy3WTQIDkjvrz0RzutrBDHdW2sY57JAUqUtm+nIWko6U9boIPCe2MiW5TBekTNcU6p1thzSwWxlp6wZp0i15dZ2QNs7MJHoS/AFS5h/qEdJ5tla01kMhSjsEqYWipR4FVUYtVcWDdm2p6LSqb6e2EafxfWEVL5RRRSGMEqCavkX0dIHkRGVGEypxfiAGQcjWOdCqf6iEMhhf3npcNRG0/+7GrmABYSQ+q23LlrnxxBUYcaVRYQTN2xD2+2tb4yoXFLXMr91aEjcqo/ykKMAY29UaDnpjkfWEmJkodba0Q1THzhIFCmR9xIuEDyesQ1UBjiQhTRN+V9UfdqowoyZYWemtmzseZKC8zwjqbLeZe5AgFFWBYOwxQuMtNcFYbB4aiEIybnIyEyWT+qIZjChxrjy1rXak1x9ZH2d4l5gJ2jW9LBAhy1FNmKAszIj5Ua9lBTDsLkAZYxQE5CQE3eK+yyNZAy1cG64Lt89SIYHmCWGO4Xo2EMJtWD6jfNas8hkrCKxtn9s8FdSp5c0tzeVT+dcoaNIsWUL7GIPljzbVRCLhcE1ba/n4FSrE17a2h2sidZH2DWsAvxeRZVZjYLBmU2Se319ZOc/rrwtvamlumRuu83vneSv9lZGaZhVk7gx9p84VtTEio157rTcWi3k1/LW1tX48V+KdYMzvjxxfDjIFqu8zkokLVRjfVhcMjhy5eaTG5mBQK+JN3LzeLRsYt86ALSNHWGHl5deeppzHra2cEkpETnSAiIPnBp0dNPHsoA4mTvy1dO7trh/90vie7Q5GqPL6UkFeQUHBYDz8JO+X8vs9QEGIO8Mlykd7PlzKG5yXlze4g7wfDMatYMFBUE1yi0uQ7IgCTxbg7xbgoYMOTa5+cofMGAhTgZRhF/W6kwW9k1DwVJEZ1+K7QdD4nlFg98fRnOF8N4A3H3ItECMQJLDvW49kLDrEgzo1QQKc/YsGDhw2bNioUaMG6Bk1atjii4cgVQsJN5ALLh6mCeKRFzpLWF588TFhiqmFkl6QAexbtHjAwAEDBw7AXQ9a2eOFQhmIsRsFcdt95kKvJFw4o4WNCGeGSyeYyMSnFvb90teEhX0XLrwLYCLo0nU9og0KTmz19OvXD3cBHs/QraemAJh1vWx93MgE4N42j2dCcXGxp1jP0PoJnvkTtj4DGUA0hHCIc96NT/Mn1A8tLp4/VE99vad+vqfftiMAqsqYrFJ93rOBAPbmc72nGK30mDB024lrTBUkU5s4BcCR02VlQzaWbSwbogdvDynDL0+/u60lR30KyMgFAUtf9a/oXzF7dn8ReLui4vnRKYSBoqi6NhGnURUOzMnPr24qytdTzbempvz8ObdAYbwNDWnUZheN5ZYeqy4qbCoygI8oyq8uLCo6NgVUBoTqXSgeDisETayoKGwqFFBRWF1YOOcOyFEgiqLoaozkiEbUsHTduj7mrDs6BRil/NH6GiOCOssEbj4YMQY/yBjtqJ206/tXgDEGsvxbnaVkI2ISXV2107cqEAoFVq0KBQIBn88XCPkCvLSzaiUoYDJsFzYLwQ9MmjbOFyhBQnj0IaFQqMRXEvKVVDU2MCKc55qZSCijMpk8babPV1JSGiodO2769HHjxvpKSktRb2ZjA5Wp6YgYsRl7C3cQTG6cObaUqzVeX7b98sppVWMTl6sn0WiDwMAkEx8ZCPCwaLg6rWrm3pVLMEC4D5at3ls1vXFZlDKVsKQTH/34QeVzBwUYgYYl2yfxV5qizSQmL5mMD2M8AIXDYfHkUYsuyn/DgHCPqmpUTgzVuTMoI8BkOdnkEck2tjIQHmQqN44wfiVHZcItVykQQYV15OoDh0dt5zyRMUpkmXsCiCgr5xqXgJzwFzj/2aKN9bLI3+tZK1rr/eulqv+zmCaOHmtybVbrpektSGansGTaFVLGlfn/F3U1HClI2h3pLLhnopWWcmmS1d1crWvOH/650F1gp5Sb9Vf/WOQ43C6nPaEkudzZlmLfAQ4pEbk/GSuGAAAAAElFTkSuQmCC" alt="Apple" class="h-12">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAMAAAC5zwKfAAAAZlBMVEUAAAD///////////////////////////////////////////////////////////////8HRZTg6PImXKFki7xFdK/v9PgXUZvB0eQ1aKiiudeDospzl8KTrtF0lsPR3etVgLaxxd3DPL3dAAAAEHRSTlMA3yAQ759gUM+/kICvcEB/iIZkaAAAA2dJREFUWMO1WduSgjAMBQEREbYX2nIH//8nFxbdrkmzgIznxRlHDrmcJmn0VhDEWZT4PpsQXpIozQOPxjrZ1WcIfhS/R5rfQkYhincb9wXYIPzz6SAdpvzazHcGkaOt3ER3Sthm3Db4nYVsB8I1I4Mr24nr/+5e2G5cTv/w+ewN+KejfJiR5jvMSPMdZ7ywA7jgekHqRXRFJfkEqdpabFbPmTkxNJK/QLYEZwYC6DwfpeIOFE7K8DWMN5evgG6FMllzuDOchKwZxt9jjRWjC/4veod2bKa/sLsVX0GlGURKS1pIzvczhgEVQS35BijSRGQgFT/T3oUoO0XFMVz4YgbQEHQdFFTHAPIfwggGkJCKQO80AvaYmS9gACPNp5tRtXc2oV8UjtOCPb5zJ2aabuKVD+5FVyV4OHZ4rNyn7cdPNUwftZkZS2emrzjHA2ngnbePn5iZZ5EWEKMPQkhLZjZdit+UDM8oNuDxwMvBN25NV4wxPloddJPnS65QEFNQAslTof9Yw5snIQfKyWBOOkhlH7MiGayFHBSyyEtWRGgjpcwzAzUvnzHkLSizsNlVTlE/otE/a5G0v6xgmkEzMYTDM4ql9pfSCHtAJSSEba4gHH6cN6UMl8Of2BhA4OFiXUuUYfs6JcdOv1QkTIhRFkSVAWIgCTGEbfA1Q9A9pwnJEalWc4muB/SusjVQARYhIARTjV7vrgpMTUDYiGCUVSdscEG+HMJG5RAnyKal5wj46GVsDcJITc86QAMp6gBVLxhqCh0560jY92yBtW4VsFOYgpx1WlRgPd9REOXrqCoV6NWkx75jFlZoBhS8deTD2Ucj20ZRzR6Z/m0hJasoA3EbDUK3iUZrNZup+8mOgTIQIHCNw8I8TRSSV5XhoyZalxTI4xk5VUqaSTFt0ZZkb60Z9nhGSI1zo1iiWpGSwTmekaIT/MtQtU0hqRGWHNuD8NhIjG986RtDu6KG9hnB/mtFyxD8Axcfs3bxcZZZQRpZaIZxe/vyqMoNl0eqzgooGtlo5sR58wV8qFs1sxo57rmAe8GxFcGHlxjH1yyfXQQdX1V9cJmGsX/dF6ztS/ctJLMNK9Pbdr7k9NmlLo10A2WY7lm4n87+QTqMOKLZbvmbfy5EDjv9a3zoH4s8jZJL+MPkJ1G2SvYNbiVGnruxYAEAAAAASUVORK5CYII=" alt="Steam" class="h-12">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAMAAAC5zwKfAAAAYFBMVEUAAAD///////////////////////////////////////////////////////////8AmRnf8uIgpjbv+fGf2akQnye/5cVAs1OAzIxwxn5QuWHP7NQwrUVgv2+Q05qv37d5MXxBAAAAD3RSTlMA3yAQ75+AYFDPv5CvcEA/hchJAAADNUlEQVRYw82Z25KiMBCGCacBBEMIIYCC7/+WO8taBro7DTjW1nx3luWfPudgsEOUVUkhhPwmzoskvUYBDy92ERIhkuw90WsZSx9Jdtq4NJYs4is8L8cj0sN6XyByfisPyYWFPEx5wO8qlieI94yMLvIkF97dXJ4mDxk9Id9AhJzeJxV5PV6R0fucYi5/QI7nBVsvWn2jT1XPl1erHe6mXjB2eHhVKxBAT3901tRbxtbTM9swlpKibWqChpYs9h1u+368Q7n71PezpFi3tWDy0Y4vMWM7JjPCZTqVLOqf66bXkiVlSlorGE0oR1RRHHkjqJq6mcESmw+9qRvlNVFgvSWbnfTwMMv3GpkYLGQSYp9J6Ok0Dc+vrYRcF8FEAnpXxZpIkasktGC5TH30i3URKyIcjhtKC+XxvWYUb06PcjojPG5Bo8kNoBk7YugIykBHj5bjTBQ4hB0YLhIw8CZGwVVumWoYQtaDAQUxlVyQFFE2mwlp0JxNQBZhADEPzuckAEejmQg5G0bQ8gXc7EY6gHpYBUuvwzLBNMewjR3tpt3uiqyEOxT052QE7dEoyukGCEBBKsM38/zt7eX0KtOHBXvcHOalOJ8XbIAeCKv1CcJWNvCnLWg1mBcDh7agk2KBHvJ6pLOcBwVdhwo0DlJU9PQogoTsggn2LS73iezOJKjIede5cY8V9dr4Du6kGbWhWDepCOw60RruexG1hbbOfYrBJdqiARsIvIcajRJMFY9Zlt4g8FlYL5lzCcG8VpxwJyfENjo9l7U1w/h0oSe20ShGaemcw5zTCm85EXUcHpaqbnjBZhFsCY8DtO/pRiEDMY+/ZYoPDgsx3Jo7WIJ0Md6gw8J/Ilb1LtpzbEdpcUXLc2NufOlnLEzdw4Cg9l6eARvIX3x6Xm/mLz5gzILZBaHP8+X+5bE3nk7u9e7lMagkgZoaVo52mL+At6PZqNlWH3y+iXLpoZsHa5vGjtPsvTvmzCPGb3gW4R5ufsPTkgg//pjGcf65L9p7Lz33IFkdeDItj+sV4f951MWkByTj9MyDe8hYycixZIlfrby++edCQtgpLtmP/rG4pkmRx4uSKJJqV+wPsjww3c0CkFEAAAAASUVORK5CYII=" alt="Xbox" class="h-12">
+      </div>
+    </div>
+
+    <!-- Right side (Quote Box) -->
+    <div class="bg-white text-black rounded-lg shadow-lg p-8">
+      <h2 class="text-xl font-semibold mb-6">Check Your Gift Card Value</h2>
+      <form class="space-y-4">
+        <select class="w-full border rounded px-3 py-2">
+          <option>Category</option>
+        </select>
+        <select class="w-full border rounded px-3 py-2">
+          <option>Country</option>
+        </select>
+        <select class="w-full border rounded px-3 py-2">
+          <option>Type</option>
+        </select>
+        <select class="w-full border rounded px-3 py-2">
+          <option>Speed</option>
+        </select>
+        <input type="number" placeholder="Please enter the card balance" class="w-full border rounded px-3 py-2">
+        <button type="submit" class="w-full bg-black text-white py-2 rounded">Get Quote</button>
+      </form>
+      <p class="mt-4 text-gray-700">Sales Price ₦0</p>
+    </div>
+  </section>
+
+
+  <script>
+    const form = document.getElementById('quoteForm');
+    const balanceInput = document.getElementById('balanceInput');
+    const salesPrice = document.getElementById('salesPrice');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const balance = parseFloat(balanceInput.value) || 0;
+
+      // Example: payout is 80% of balance
+      const payoutRate = 0.8;
+      const payout = balance * payoutRate;
+
+      salesPrice.textContent = `Sales Price ₦${payout.toFixed(2)}`;
+    });
+  </script>
+  <div class="bg-gray-100">
+  <section class="bg-gray-100 text-black py-12 px-8 flex flex-col md:flex-row items-center justify-between rounded-lg shadow-lg max-w-5xl mx-auto">
+    
+    <!-- Left side text -->
+    <div class="max-w-lg">
+      <h2 class="text-3xl font-bold">
+        Sign up & Get ₦3,000 Cash + ₦2,100 in Coupons!
+      </h2>
+      <p class="text-lg">
+        New users get ₦3,000 instantly, plus 5 exclusive coupons to boost your first gift card sales. Register now and start selling your gift cards for more!
+      </p>
+      <button class="mt-6 bg-black text-white px-6 py-3 rounded-lg hover:bg-gray-800">
+        Register now →
+      </button>
+      <div class="flex space-x-8 mt-6">
+        <div class="text-center">
+          <p class="text-2xl font-bold">₦3,000</p>
+          <p class="text-sm">Cash Bonus</p>
+        </div>
+        <div class="text-center">
+          <p class="text-2xl font-bold">₦2,100</p>
+          <p class="text-sm">Coupon</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right side image -->
+    <div class="mt-8 md:mt-0 md:ml-12">
+      <img
+        src="https://carding.icu/images/home-coin-data.png"
+        alt="Gift box with coins and coupons"
+        class="w-64 h-auto"
+      />
+    </div>
+  </section>
+  </div>
+
+  <div class="bg-gray-200">
+  <!-- Supported Gift Cards Section -->
+  <section class="max-w-6xl mx-auto py-16 px-6">
+    <!-- Heading + Description -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-gray-800">Wide Range of Supported Gift Cards</h2>
+      <p class="mt-4 text-gray-600">
+        Our platform supports a wide range of popular gift card brands, giving you more options and flexibility.
+      </p>
+      <button class="mt-6 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+        View more +
+      </button>
+    </div>
+
+    <!-- Grid of Gift Card Logos -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+      <!-- Top row -->
+      <img src="apple.png" alt="Apple Gift Card" class="h-20 mx-auto">
+      <img src="steam.png" alt="Steam Gift Card" class="h-20 mx-auto">
+      <img src="Razergold.png" alt="Razer Gold Gift Card" class="h-20 mx-auto">
+      <img src="xbox.jpeg" alt="Xbox Gift Card" class="h-20 mx-auto">
+
+      <!-- Bottom row -->
+      <img src="ebay.jpeg" alt="eBay Gift Card" class="h-20 mx-auto">
+      <img src="sephora.png" alt="Sephora Gift Card" class="h-20 mx-auto">
+      <img src="googleplay.png" alt="Google Play Gift Card" class="h-20 mx-auto">
+      <img src="macys.jpeg" alt="Macy’s Gift Card" class="h-20 mx-auto">
+    </div>
+  </section>
+  </div>
+
+  <div class="bg-gray-100">
+    <!-- Steps Section -->
+  <section class="max-w-6xl mx-auto py-16 px-6 text-center">
+    <!-- Heading -->
+    <h2 class="text-3xl font-bold text-gray-800">How to Sell Your Gift Cards?</h2>
+    <p class="mt-2 text-lg text-gray-600">Sell Your Gift Cards in 3 Easy Steps</p>
+
+    <!-- Steps Grid -->
+    <div class="mt-12 flex flex-col md:flex-row items-center justify-center md:space-x-16 space-y-12 md:space-y-0">
+      
+      <!-- Step 1 -->
+      <div class="flex flex-col items-center">
+        <div img src="home-step1.png" alt="User Icon" class="w-24 h-24 flex items-center justify-center rounded-full bg-blue-600 text-white text-3xl font-bold">
+          👤
+        </div>
+        <h3 class="mt-4 text-xl font-semibold text-gray-800">Create Account</h3>
+        <p class="mt-2 text-gray-600 max-w-xs">Create your secure account in minutes.</p>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="flex flex-col items-center">
+        <div class="w-24 h-24 flex items-center justify-center rounded-full bg-green-600 text-white text-3xl font-bold">
+          🎁
+        </div>
+        <h3 class="mt-4 text-xl font-semibold text-gray-800">Sell Card</h3>
+        <p class="mt-2 text-gray-600 max-w-xs">Enter your card details and get verified.</p>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="flex flex-col items-center">
+        <div class="w-24 h-24 flex items-center justify-center rounded-full bg-purple-600 text-white text-3xl font-bold">
+          💰
+        </div>
+        <h3 class="mt-4 text-xl font-semibold text-gray-800">Get Paid</h3>
+        <p class="mt-2 text-gray-600 max-w-xs">Withdraw your money instantly to your bank.</p>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <div class="bg-gray-200">
+    <!-- Platform Advantages Section -->
+  <section class="max-w-6xl mx-auto py-16 px-6">
+    <!-- Heading + Description -->
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-800">Platform Advantages</h2>
+      <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+        Carding is your trusted gift card trading platform, providing secure and fast gift card exchange services.
+      </p>
+    </div>
+
+    <!-- Grid of Advantages -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Secure -->
+      <div class="bg-white rounded-lg shadow-md p-6 text-center">
+        <div class="text-4xl mb-4">🔒</div>
+        <h3 class="text-xl font-semibold text-gray-800">Secure</h3>
+        <p class="mt-2 text-gray-600">Industry-leading protection for every trade</p>
+      </div>
+
+      <!-- Best Price -->
+      <div class="bg-white rounded-lg shadow-md p-6 text-center">
+        <div class="text-4xl mb-4">💲</div>
+        <h3 class="text-xl font-semibold text-gray-800">Best Price</h3>
+        <p class="mt-2 text-gray-600">Get the maximum value for your cards</p>
+      </div>
+
+      <!-- Variety -->
+      <div class="bg-white rounded-lg shadow-md p-6 text-center">
+        <div class="text-4xl mb-4">🎁</div>
+        <h3 class="text-xl font-semibold text-gray-800">Variety</h3>
+        <p class="mt-2 text-gray-600">All major brands, one platform</p>
+      </div>
+
+      <!-- Fast -->
+      <div class="bg-white rounded-lg shadow-md p-6 text-center">
+        <div class="text-4xl mb-4">⚡</div>
+        <h3 class="text-xl font-semibold text-gray-800">Fast</h3>
+        <p class="mt-2 text-gray-600">Sell and withdraw in minutes</p>
+      </div>
+
+      <!-- Seamless -->
+      <div class="bg-white rounded-lg shadow-md p-6 text-center">
+        <div class="text-4xl mb-4">🔄</div>
+        <h3 class="text-xl font-semibold text-gray-800">Seamless</h3>
+        <p class="mt-2 text-gray-600">Simple steps, smooth experience</p>
+      </div>
+
+      <!-- 24/7 Support -->
+      <div class="bg-white rounded-lg shadow-md p-6 text-center">
+        <div class="text-4xl mb-4">📞</div>
+        <h3 class="text-xl font-semibold text-gray-800">24/7 Support</h3>
+        <p class="mt-2 text-gray-600">Always here when you need us</p>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <div class="bg-gray-100">
+  <!-- Web & App Section -->
+  <section class="max-w-6xl mx-auto py-16 px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    
+    <!-- Left side text -->
+    <div class="space-y-6">
+      <h2 class="text-3xl font-bold text-gray-800">Web & App — Designed for Your Convenience</h2>
+      <p class="text-lg text-gray-600">
+        Sell and manage gift cards effortlessly — enjoy the full power of our web platform and the flexibility of our mobile app, anytime, anywhere.
+      </p>
+      <div class="flex space-x-4">
+        <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+          Register now →
+        </button>
+        <button class="bg-black text-white px-6 py-3 rounded-lg hover:bg-gray-800">
+          Download App →
+        </button>
+      </div>
+    </div>
+
+    <!-- Right side mockups -->
+    <div class="relative flex justify-center">
+      <!-- Desktop mockup -->
+      <img src="https://carding.icu/images/home-dashboard.png" alt="Web dashboard mockup" class="w-80 h-auto rounded-lg shadow-lg">
+    </div>
+  </section>
+  </div>
+
+  <div class="bg-gray-200">
+    <!-- Testimonials Section -->
+  <section class="max-w-6xl mx-auto py-16 px-6">
+    <!-- Heading -->
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-800">Trusted by 1,000,000+ Users</h2>
+      <p class="mt-2 text-lg text-gray-600">
+        Hear what our users say about trading gift cards with us
+      </p>
+    </div>
+
+    <!-- Testimonials Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Testimonial 1 -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/FaithN.png" alt="Faith N." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Faith N.</h3>
+        </div>
+        <p class="text-gray-600">Customer support is always online. I got help at 2 AM when I had a question.</p>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/EmmanuelO.png" alt="Emmanuel O." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Emmanuel O.</h3>
+        </div>
+        <p class="text-gray-600">The platform is super secure. I've sold cards multiple times, never had an issue.</p>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/GraceA.png" alt="Grace A." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Grace A.</h3>
+        </div>
+        <p class="text-gray-600">They support all the brands I use — Apple, Google Play, Steam, everything in one place.</p>
+      </div>
+
+      <!-- Testimonial 4 -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/KelvinD.png" alt="Kelvin D." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Kelvin D.</h3>
+        </div>
+        <p class="text-gray-600">Smooth interface and clear steps. Even my first sale went perfectly.</p>
+      </div>
+
+      <!-- Testimonial 5 -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/ChikaE.png" alt="Chika E." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Chika E.</h3>
+        </div>
+        <p class="text-gray-600">I love how quick the withdrawals are. My funds hit my bank in minutes!</p>
+      </div>
+
+      <!-- Testimonial 6 -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/AmaraI.png" alt="Amara I." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Amara I.</h3>
+        </div>
+        <p class="text-gray-600">Got stuck once and the support team helped instantly. Great service.</p>
+      </div>
+
+      <!-- Testimonial 7 -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/PeterM.png" alt="Peter M." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Peter M.</h3>
+        </div>
+        <p class="text-gray-600">I feel safe using this platform. Every trade is verified and transparent.</p>
+      </div>
+
+      <!-- Testimonial 8 -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/JoyO.png" alt="Joy O." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Joy O.</h3>
+        </div>
+        <p class="text-gray-600">Best platform I’ve used so far — fair rates, fast payments, and great support.</p>
+      </div>
+
+      <!-- Testimonial 9 -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/TundeA.png" alt="Tunde A." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Tunde A.</h3>
+        </div>
+        <p class="text-gray-600">"Really fast! Sold my Steam card and received money in less than 5 minutes.</p>
+      </div>
+
+       <!-- Testimonial 10 -->
+       <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/MichaelO.png" alt="Michael O." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Michael O.</h3>
+        </div>
+        <p class="text-gray-600">Carding gave me the best rate for my Amazon cards. Got paid in minutes!</p>
+       </div>
+
+       <!-- Testimonial 11 -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/JohnM.png" alt="John M." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">John M.</h3>
+        </div>
+        <p class="text-gray-600">What I love most is the smooth process — no stress, just upload and cash out.</p>
+      </div>
+
+       <!-- Testimonial 12 -->
+       <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center space-x-4 mb-4">
+          <img src="https://carding.icu/images/comment/SarahK.png" alt="Sarah K." class="w-12 h-12 rounded-full">
+          <h3 class="font-semibold text-gray-800">Sarah K.</h3>
+        </div>
+        <p class="text-gray-600">I feel safe using this platform. Every trade is verified and transparent.</p>
+       </div>
+
+
+    </div>
+  </section>
+  </div>
+  
+  <div class="bg-gray-100">
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-start md:items-center">
+      
+      <!-- Left side: Logo + tagline -->
+      <div class="mb-6 md:mb-0">
+        <div class="flex items-center space-x-3">
+          <div class="text-2xl font-bold text-white">CD</div>
+          <span class="text-xl font-semibold text-white">Carding</span>
+        </div>
+        <p class="mt-3 text-gray-400 max-w-sm">
+          Your trusted gift card trading platform. Fast, secure &amp; reliable exchange.
+        </p>
+      </div>
+
+      <!-- Right side: Privacy + Contact -->
+      <div class="flex flex-col md:flex-row md:space-x-6 space-y-3 md:space-y-0">
+        <a href="#" class="hover:text-white">Privacy Policy</a>
+        <a href="mailto:support@carding.com" class="hover:text-white">support@carding.com</a>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-500 text-sm">
+      © 2026 Carding Platform. All rights reserved.
+    </div>
+  </footer>
+  </div>
+
+
+</body>
+</html>
